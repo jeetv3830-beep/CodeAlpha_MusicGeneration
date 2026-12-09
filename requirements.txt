@@ -1,0 +1,7 @@
+tensorflow>=2.16.0
+music21>=9.1.0
+numpy>=1.26.0
+streamlit>=1.35.0
+pretty_midi>=0.2.10
+requests>=2.31.0
+pytest>=8.0.0

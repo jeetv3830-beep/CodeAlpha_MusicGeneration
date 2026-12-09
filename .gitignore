@@ -1,0 +1,28 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Datasets, trained models, and generated outputs
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Testing & IDE caches
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.log
